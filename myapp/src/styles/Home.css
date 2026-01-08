@@ -1,0 +1,285 @@
+.home-page {
+  padding: 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  min-height: 60vh;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: #fff;
+  color: #667eea;
+}
+
+.btn-primary:hover {
+  background: #f0f0f0;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.btn-secondary:hover {
+  background: #fff;
+  color: #667eea;
+}
+
+.hero-img {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.categories,
+.products,
+.blog,
+.testimonials {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.categories h2,
+.products h2,
+.blog h2,
+.testimonials h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.category-grid,
+.product-grid,
+.blog-grid,
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.category-card,
+.product-card,
+.blog-card,
+.testimonial-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.category-card:hover,
+.product-card:hover,
+.blog-card:hover,
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card img,
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}
+
+.category-card h3,
+.product-card h3,
+.blog-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.category-card p,
+.blog-card p,
+.testimonial-card p {
+  color: #666;
+  line-height: 1.5;
+}
+
+.product-card .price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.blog-card .date {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #999;
+}
+
+.testimonial-card footer {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .category-grid,
+  .product-grid,
+  .blog-grid,
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 1rem 0.5rem;
+  }
+
+  .hero-text h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .categories h2,
+  .products h2,
+  .blog h2,
+  .testimonials h2 {
+    font-size: 2rem;
+  }
+
+  .category-card,
+  .product-card,
+  .blog-card,
+  .testimonial-card {
+    padding: 1rem;
+  }
+}
+
+/* PRODUCT BUTTON CONTAINER */
+.product-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+/* ADD TO CART BUTTON */
+.btn-cart {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #1a73e8;
+  background: transparent;
+  color: #1a73e8;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-cart:hover {
+  background: #1a73e8;
+  color: #fff;
+}
+
+/* BUY NOW BUTTON */
+.btn-buy {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  background: linear-gradient(135deg, #2facff, #0094f7);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-buy:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* PRODUCT CARD IMPROVEMENT (OPTIONAL BUT NICE) */
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Push buttons to bottom */
+.product-buttons {
+  margin-top: auto;
+}
